@@ -69,7 +69,7 @@ export function AppSidebar() {
             <Collapsible key={group.label} open={isCollapsed ? true : undefined} defaultOpen={hasActive} className="group/collapsible">
               <SidebarGroup className="py-0 group-data-[collapsible=icon]:px-1">
                 <SidebarGroupLabel asChild>
-                  <CollapsibleTrigger className="mt-2 flex w-full items-center justify-between overflow-hidden rounded-md px-2 py-1.5 text-[14px] font-semibold uppercase tracking-[0.14em] text-muted-foreground/80 hover:text-foreground">
+                  <CollapsibleTrigger className="mt-2 flex w-full items-center justify-between overflow-hidden rounded-md px-2 py-1.5 text-[14px] font-semibold tracking-wide text-muted-foreground/80 hover:text-foreground">
                     <span className="truncate">{group.label}</span>
                     <ChevronRight className="h-3.5 w-3.5 shrink-0 transition-transform group-data-[state=open]/collapsible:rotate-90" />
                   </CollapsibleTrigger>
