@@ -166,7 +166,7 @@ function Dashboard() {
           <div className="flex flex-col gap-6 xl:flex-row xl:items-start xl:justify-between">
             <div className="min-w-0 flex-1">
               <div className="inline-flex items-center gap-1.5 rounded-full bg-success/10 px-2.5 py-1 text-[16px] font-medium text-success ring-1 ring-inset ring-success/25">
-                <span className="h-1.5 w-1.5 animate-pulse rounded-full bg-success" /> SYSTEM OPERATIONAL
+                <span className="h-1.5 w-1.5 animate-pulse rounded-full bg-success" /> System Operational
               </div>
               <h1 className="mt-3 break-words text-3xl font-bold tracking-tight text-foreground sm:text-4xl lg:text-5xl">Data Automation Studio</h1>
               <p className="mt-2 text-[15px] font-medium text-foreground/50 lg:text-[16px]">Jul 9, 2026 · Platform overview &amp; live health</p>
@@ -195,9 +195,9 @@ function Dashboard() {
           </div>
 
           <div className="grid grid-cols-2 gap-6 md:grid-cols-4 lg:gap-8">
-            <InlineMetric label="Records today" value="2.4M" hint="↑ 12.3%" hintTone="success" />
-            <InlineMetric label="Composite success" value="94.8%" hint="Composite" />
-            <InlineMetric label="Avg cycle time" value="42m" hint="Per workflow" />
+            <InlineMetric label="Records Today" value="2.4M" hint="↑ 12.3%" hintTone="success" />
+            <InlineMetric label="Composite Success" value="94.8%" hint="Composite" />
+            <InlineMetric label="Avg Cycle Time" value="42m" hint="Per workflow" />
             <InlineMetric label="Alerts" value="6" hint="3 Errors · 3 Warnings" hintTone="danger" isCount />
           </div>
         </div>
@@ -207,7 +207,7 @@ function Dashboard() {
       {/* QUICK NAV */}
       <Surface className="!p-4">
         <div className="flex flex-wrap items-center gap-2">
-          <div className="mr-1 inline-flex items-center gap-1.5 text-[15px] font-semibold uppercase tracking-wider text-muted-foreground">
+          <div className="mr-1 inline-flex items-center gap-1.5 text-[15px] font-semibold tracking-wider text-muted-foreground">
             <Zap className="h-3 w-3 text-primary" /> Quick Nav
           </div>
           {quickNav.map((q) => (
@@ -230,7 +230,7 @@ function Dashboard() {
           icon={<Layers className="h-4 w-4" />}
           label="Data Layers"
           value="0"
-          unit="registered"
+          unit="Registered"
           accent="info"
           chips={[
             { l: "0 active", tone: "success" },
@@ -244,7 +244,7 @@ function Dashboard() {
           icon={<Database className="h-4 w-4" />}
           label="Data Sources"
           value="0"
-          unit="sources"
+          unit="Sources"
           accent="primary"
           chips={[
             { l: "0 connected", tone: "success" },
@@ -258,7 +258,7 @@ function Dashboard() {
           icon={<Briefcase className="h-4 w-4" />}
           label="Jobs"
           value="47"
-          unit="this cycle"
+          unit="This Cycle"
           accent="secondary"
           chips={[
             { l: "31 done", tone: "success" },
@@ -272,7 +272,7 @@ function Dashboard() {
           icon={<ShieldCheck className="h-4 w-4" />}
           label="Data Quality"
           value="94.8%"
-          unit="avg pass rate"
+          unit="Avg Pass Rate"
           accent="success"
           chips={[
             { l: "19 pass", tone: "success" },
@@ -290,7 +290,7 @@ function Dashboard() {
           icon={<Database className="h-4 w-4" />}
           label="Registered Database Instances"
           value="2"
-          unit="instances"
+          unit="Instances"
           accent="success"
           chips={[
             { l: "2 with databases", tone: "success" },
@@ -304,7 +304,7 @@ function Dashboard() {
           icon={<GitBranch className="h-4 w-4" />}
           label="Data Mapping"
           value="5"
-          unit="mappings"
+          unit="Mappings"
           accent="secondary"
           chips={[
             { l: "5 active", tone: "success" },
@@ -318,7 +318,7 @@ function Dashboard() {
           icon={<Users className="h-4 w-4" />}
           label="Entities"
           value="5"
-          unit="entities"
+          unit="Entities"
           accent="primary"
           chips={[{ l: "5 active", tone: "success" }]}
           footer={{ l: "Deliveries this week", v: "47" }}
@@ -328,7 +328,7 @@ function Dashboard() {
           icon={<FileText className="h-4 w-4" />}
           label="Metadata Management"
           value="42"
-          unit="records"
+          unit="Records"
           accent="info"
           chips={[
             { l: "28 published", tone: "success" },
@@ -607,7 +607,7 @@ function InlineMetric({
   return (
     <div className="min-w-0">
       <div className={`text-[32px] font-extrabold leading-none tracking-tight lg:text-[44px] ${isCount ? "text-danger" : "text-foreground"}`}>{value}</div>
-      <div className="mt-2 text-[13px] font-semibold uppercase tracking-[0.1em] text-foreground/60 lg:text-[14px]">{label}</div>
+      <div className="mt-2 text-[13px] font-semibold tracking-[0.1em] text-foreground/60 lg:text-[14px]">{label}</div>
       {hint && (
         <div
           className={`mt-1 text-[13px] font-medium lg:text-[15px] ${
@@ -701,7 +701,7 @@ function ModuleCard({
         <GlowCircle accent={accent} size="md">{icon}</GlowCircle>
         <div className="text-right">
           <div className="text-[34px] font-bold leading-none tracking-tight text-foreground lg:text-[40px]">{value}</div>
-          <div className="mt-1 text-[15px] uppercase tracking-wider text-muted-foreground lg:text-[16px]">{unit}</div>
+          <div className="mt-1 text-[15px] tracking-wider text-muted-foreground lg:text-[16px]">{unit}</div>
         </div>
       </div>
       <div className="relative mt-4 text-[15px] font-semibold text-foreground/90 lg:text-[16px]">{label}</div>
@@ -766,7 +766,7 @@ function MiniStat({
         <span className={`inline-flex h-6 w-6 items-center justify-center rounded-lg ring-1 ring-inset ${iconTone[tone]}`}>{i}</span>
         {up !== undefined && <ArrowUpRight className={`h-3 w-3 ${up ? "text-success" : "text-danger rotate-90"}`} />}
       </div>
-      <div className="mt-2 text-[15px] uppercase tracking-wider text-muted-foreground lg:text-[16px]">{l}</div>
+      <div className="mt-2 text-[15px] tracking-wider text-muted-foreground lg:text-[16px]">{l}</div>
       <div className="mt-0.5 text-[22px] font-bold leading-tight text-foreground lg:text-[26px]">{v}</div>
       <div className="mt-0.5 text-[13px] leading-snug text-muted-foreground lg:text-[14px]">{h}</div>
     </div>

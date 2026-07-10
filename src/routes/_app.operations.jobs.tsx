@@ -83,7 +83,7 @@ function JobsPage() {
         {stats.map((s) => (
           <Surface key={s.label} className="!p-4">
             <div className="flex items-start justify-between">
-              <div className="text-[16px] font-semibold uppercase tracking-wider text-muted-foreground">{s.label}</div>
+              <div className="text-[16px] font-semibold tracking-wider text-muted-foreground">{s.label}</div>
               <s.icon className={cn("h-4 w-4", toneBg(s.tone))} />
             </div>
             <div className={cn("mt-2 text-[32px] font-bold leading-none tracking-tight", toneBg(s.tone))}>{s.value}</div>

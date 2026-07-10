@@ -42,7 +42,7 @@ function MetricCard({ label, value, subValue, icon: Icon }: MetricCardProps) {
   return (
     <div className="flex flex-col justify-between rounded-xl border border-border/60 bg-white p-4 shadow-xs transition-all hover:border-primary/30">
       <div className="flex items-start justify-between">
-        <span className="text-[12px] font-bold uppercase tracking-wider text-foreground/50">
+        <span className="text-[12px] font-bold tracking-wider text-foreground/50">
           {label}
         </span>
         <Icon className="h-4 w-4 text-[#B88A2A]" />

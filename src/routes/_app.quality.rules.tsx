@@ -585,27 +585,27 @@ function QualityRulesPage() {
       <div className="grid grid-cols-2 gap-4 sm:grid-cols-3 xl:grid-cols-5">
         {/* TOTAL */}
         <div className="rounded-xl border border-border/60 bg-white p-4.5 shadow-xs">
-          <div className="text-[12px] font-bold uppercase tracking-wider text-foreground/50">Total</div>
+          <div className="text-[12px] font-bold tracking-wider text-foreground/50">Total</div>
           <div className="mt-2 text-3xl font-bold tracking-tight text-foreground">{stats.total}</div>
         </div>
         {/* ENABLED */}
         <div className="rounded-xl border border-success/20 bg-success/5 p-4.5 shadow-xs">
-          <div className="text-[12px] font-bold uppercase tracking-wider text-success/80">Enabled</div>
+          <div className="text-[12px] font-bold tracking-wider text-success/80">Enabled</div>
           <div className="mt-2 text-3xl font-bold tracking-tight text-success">{stats.enabled}</div>
         </div>
         {/* PASSING */}
         <div className="rounded-xl border border-info/20 bg-info/5 p-4.5 shadow-xs">
-          <div className="text-[12px] font-bold uppercase tracking-wider text-info/80">Passing</div>
+          <div className="text-[12px] font-bold tracking-wider text-info/80">Passing</div>
           <div className="mt-2 text-3xl font-bold tracking-tight text-info">{stats.passing}</div>
         </div>
         {/* FAILING */}
         <div className="rounded-xl border border-danger/20 bg-danger/5 p-4.5 shadow-xs">
-          <div className="text-[12px] font-bold uppercase tracking-wider text-danger/80">Failing</div>
+          <div className="text-[12px] font-bold tracking-wider text-danger/80">Failing</div>
           <div className="mt-2 text-3xl font-bold tracking-tight text-danger">{stats.failing}</div>
         </div>
         {/* DISABLED */}
         <div className="rounded-xl border border-border/60 bg-foreground/[0.02] p-4.5 shadow-xs">
-          <div className="text-[12px] font-bold uppercase tracking-wider text-foreground/40">Disabled</div>
+          <div className="text-[12px] font-bold tracking-wider text-foreground/40">Disabled</div>
           <div className="mt-2 text-3xl font-bold tracking-tight text-muted-foreground">{stats.disabled}</div>
         </div>
       </div>
