@@ -133,11 +133,11 @@ function Login() {
               transition={{ duration: 0.8, delay: 0.15 }}
               className="mt-5 text-[24px] font-bold leading-[1.1] tracking-[-0.02em] sm:text-[28px] lg:text-[30px] xl:text-[36px]"
             >
-              <span className="text-[#B88A2A]">Orchestrate.</span>{" "}
-              <span className="text-[#A67922]">Govern.</span>{" "}
-              <span className="text-[#C5A059]">Monitor.</span>
+              <span className="text-[#B88A2A]">Automate,</span>{" "}
+              <span className="text-[#A67922]">Monitor,</span>{" "}
+              <span className="text-[#C5A059]">and Govern</span>
               <br />
-              <span className="text-foreground">Enterprise Data.</span>
+              <span className="text-foreground">Enterprise Data Workflows</span>
             </motion.h1>
 
             <motion.p
